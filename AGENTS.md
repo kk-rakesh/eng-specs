@@ -1,0 +1,8 @@
+# AGENTS.md
+
+Repo of engineering specs and review skills (Java, Go). Markdown only, no build.
+
+- Specs: `golang/SPEC.md`, `java/SPEC.md`. Review skills: `*/CTO_REVIEW.md`, `*/SECURITY_REVIEW.md`, `shared/FIGMA_FIDELITY.md`, `shared/AI_REVIEW_PIPELINE.md`.
+- Keep each skill file with front matter `name` and `description`. Findings must cite file and line.
+- When adding a rule, state the concrete failure it prevents. Add a "do not flag" line if it could cause noisy reviews.
+- Update README.md table when adding files.
