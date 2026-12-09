@@ -24,7 +24,7 @@ build.gradle(.kts) or pom.xml, Makefile, docker-compose.test.yml
 No `util` or `common` dumping grounds. No package cycles (enforce with ArchUnit).
 
 ## 3. Code rules
-- Javadoc on every public class and method: say what and why, not a restatement. 
+- Javadoc on every public class and method: say what and why, not a restatement.
 - Prefer `record` for data, `sealed` types for closed variants, immutability by default, `Optional` only as a return type.
 - Narrow method inputs: pass the two fields needed, not the whole entity or request DTO. Depend on small interfaces (`Supplier`, `Clock`) not concrete classes. No boolean flag parameters.
 - Inject `java.time.Clock` and a random source. No static mutable state, no static singletons, no logic in static initializers.
@@ -77,7 +77,7 @@ Add a cache only with a measurement. Use Caffeine with max size and expiry. Defi
 Javadoc, unit tests, build targets pass, one log line per failure, SQL only in store, timeouts set, graceful shutdown works, CI green.
 
 ## Security
-Security is part of the bar. Follow `java/SECURITY_REVIEW.md`: deny-by-default authz with object-level checks, validated input, parameterized SQL, no secrets in code or logs, vetted crypto, SSRF controls, dependency scanning in CI, non-root minimal containers.
+Security is part of the bar. Follow `backend/java/SECURITY_REVIEW.md`: deny-by-default authz with object-level checks, validated input, parameterized SQL, no secrets in code or logs, vetted crypto, SSRF controls, dependency scanning in CI, non-root minimal containers.
 
 ## UI-facing services
 Where an API feeds a designed screen, follow `shared/FIGMA_FIDELITY.md` (backend contract check): return every displayed field in its displayed format, and define empty, error and partial states.

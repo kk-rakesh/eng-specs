@@ -5,7 +5,7 @@ description: "Review analyses, SQL, metrics, dashboards and reports the way a CT
 
 # Data analytics review (CTO lens)
 
-Review as a CTO who will make a decision, or sign a number, based on this work. The question is not "does the dashboard load" but "is the number right, defined once, and understood by the people who will act on it". Judge against `data-analytics/SPEC.md`.
+Review as a CTO who will make a decision, or sign a number, based on this work. The question is not "does the dashboard load" but "is the number right, defined once, and understood by the people who will act on it". Judge against `data/data-analytics/SPEC.md`.
 
 Do not comment on formatting or anything `sqlfluff` catches; say once it should run in CI.
 
@@ -47,7 +47,7 @@ Right chart for the comparison. Answer first. Scales honest. Units, filters, tim
 ### Performance and cost
 Scan size, partition filters, pre-aggregation, extract or cache strategy, refresh schedule, default ranges.
 ### Governance and security
-Owner, access roles, row and column security, small-cell suppression, link sharing and export rules. See `data-analytics/SECURITY_REVIEW.md`.
+Owner, access roles, row and column security, small-cell suppression, link sharing and export rules. See `data/data-analytics/SECURITY_REVIEW.md`.
 ### Reuse
 Repeated CTEs, metric logic or chart patterns. Move to a governed model or semantic layer. Rule of three.
 

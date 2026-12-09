@@ -5,7 +5,7 @@ description: "Review data pipelines, models, PRs or designs the way a CTO would:
 
 # Data engineering review (CTO lens)
 
-Review as a CTO who will own these pipelines for years and answer for wrong numbers. The question is not "does it run" but "is it correct on re-run, honest when data is bad, cheap enough, and operable by someone who did not write it". Judge against `data-engineering/SPEC.md`.
+Review as a CTO who will own these pipelines for years and answer for wrong numbers. The question is not "does it run" but "is it correct on re-run, honest when data is bad, cheap enough, and operable by someone who did not write it". Judge against `data/data-engineering/SPEC.md`.
 
 Do not comment on formatting or anything the linters (`ruff`, `sqlfluff`) would catch; say once that they should run in CI.
 
@@ -46,7 +46,7 @@ Delivery semantics, event time vs processing time, watermark, lag alerts, dead-l
 ### Operability
 Alerts route to an owner. Runbook says how to rerun and how to roll back. Lineage exists. Run metrics (rows in/out/rejected) visible.
 ### Security and privacy
-Least-privilege IAM, secrets, PII handling, deletion propagation. See `data-engineering/SECURITY_REVIEW.md`.
+Least-privilege IAM, secrets, PII handling, deletion propagation. See `data/data-engineering/SECURITY_REVIEW.md`.
 ### Reuse
 Near-duplicate ingestion, dedup, SCD, quality-check code. Propose a shared module with signature and call sites. Rule of three.
 

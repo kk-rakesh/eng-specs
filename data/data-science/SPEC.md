@@ -55,7 +55,7 @@ Logic that matters moves from notebook to `src/` with tests. Notebooks are not d
 
 ## 9. Security and privacy
 - Minimum data needed. PII removed or tokenized for training unless required. No secrets or customer data in notebooks, repos or tracked artifacts.
-- Guard against prompt injection, data poisoning and model extraction where relevant. Follow `data-science/SECURITY_REVIEW.md`.
+- Guard against prompt injection, data poisoning and model extraction where relevant. Follow `data/data-science/SECURITY_REVIEW.md`.
 
 ## 10. Tests
 - Unit tests for feature functions, metric code and preprocessing (edge cases: empty, nulls, extremes, new categories).
@@ -67,4 +67,4 @@ Logic that matters moves from notebook to `src/` with tests. Notebooks are not d
 Brief and baseline recorded, no leakage, reproducible run, uplift shown with uncertainty, slices and fairness checked, model card written, serving tested with fallback, monitoring and retraining defined, security review passed, CI green.
 
 ## Related
-Upstream data: `data-engineering/SPEC.md`. Reviews: `data-science/CTO_REVIEW.md`, `data-science/SECURITY_REVIEW.md`. Metric definitions shared with `data-analytics/SPEC.md`. Do not flag: formatting caught by linters, "try a bigger model" without evidence.
+Upstream data: `data/data-engineering/SPEC.md`. Reviews: `data/data-science/CTO_REVIEW.md`, `data/data-science/SECURITY_REVIEW.md`. Metric definitions shared with `data/data-analytics/SPEC.md`. Do not flag: formatting caught by linters, "try a bigger model" without evidence.

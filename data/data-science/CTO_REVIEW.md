@@ -5,7 +5,7 @@ description: "Review data science and ML work (notebooks, training code, models,
 
 # Data science and ML review (CTO lens)
 
-Review as a CTO who will put this model in front of customers and answer for its decisions. The question is not "is the metric high" but "is the result real, is it better than the simple alternative, and can we run, watch and roll it back". Judge against `data-science/SPEC.md`.
+Review as a CTO who will put this model in front of customers and answer for its decisions. The question is not "is the metric high" but "is the result real, is it better than the simple alternative, and can we run, watch and roll it back". Judge against `data/data-science/SPEC.md`.
 
 Do not comment on formatting or anything linters catch; say once they should run in CI.
 
@@ -49,7 +49,7 @@ Data and concept drift, delayed-label performance, alert owners, retraining trig
 ### Cost and complexity
 Compute spent vs uplift. Maintenance burden. Could a rule or SQL do 90% of this?
 ### Security and privacy
-See `data-science/SECURITY_REVIEW.md`.
+See `data/data-science/SECURITY_REVIEW.md`.
 ### Reuse
 Duplicate feature code, evaluation harnesses, data loaders. Propose a shared module. Rule of three.
 

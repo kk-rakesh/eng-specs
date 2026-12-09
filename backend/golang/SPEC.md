@@ -67,7 +67,7 @@ Add a cache only with a measurement. Define invalidation, worst-case staleness, 
 Doc comments, unit tests, Makefile targets pass, one log line per failure, SQL only in store, timeouts set, shutdown works, CI green.
 
 ## Security
-Security is part of the bar. Follow `golang/SECURITY_REVIEW.md`: deny-by-default authz with object-level checks, validated input, parameterized SQL, no secrets in code or logs, vetted crypto, SSRF controls, dependency scanning in CI, non-root minimal containers.
+Security is part of the bar. Follow `backend/golang/SECURITY_REVIEW.md`: deny-by-default authz with object-level checks, validated input, parameterized SQL, no secrets in code or logs, vetted crypto, SSRF controls, dependency scanning in CI, non-root minimal containers.
 
 ## UI-facing services
 Where an API feeds a designed screen, follow `shared/FIGMA_FIDELITY.md` (backend contract check): return every displayed field in its displayed format, and define empty, error and partial states.

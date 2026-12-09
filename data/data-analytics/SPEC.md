@@ -57,7 +57,7 @@ Makefile  sqlfluff config  CI config
 
 ## 9. Security and privacy
 - Access by role. Row and column-level security for sensitive data. Aggregate or suppress small cells to avoid identifying individuals.
-- No PII in screenshots, shared links, exports, slides or chat. Shared links expire. Follow `data-analytics/SECURITY_REVIEW.md`.
+- No PII in screenshots, shared links, exports, slides or chat. Shared links expire. Follow `data/data-analytics/SECURITY_REVIEW.md`.
 
 ## 10. Reproducibility and review
 - Analyses are rerunnable from a README: inputs, query, parameters, environment, date run.
@@ -68,4 +68,4 @@ Makefile  sqlfluff config  CI config
 Question and audience stated, metrics from the governed definitions, joins checked for fan-out, reconciled to a second source, caveats and uncertainty shown, chart choices defensible, freshness and owner visible, access and PII checked, reviewed.
 
 ## Related
-Upstream data: `data-engineering/SPEC.md`. Reviews: `data-analytics/CTO_REVIEW.md`, `data-analytics/SECURITY_REVIEW.md`. Modeling work: `data-science/SPEC.md`. Do not flag: formatting caught by `sqlfluff`, color taste with no accuracy or accessibility impact.
+Upstream data: `data/data-engineering/SPEC.md`. Reviews: `data/data-analytics/CTO_REVIEW.md`, `data/data-analytics/SECURITY_REVIEW.md`. Modeling work: `data/data-science/SPEC.md`. Do not flag: formatting caught by `sqlfluff`, color taste with no accuracy or accessibility impact.

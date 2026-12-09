@@ -5,7 +5,7 @@ description: "Review Go code, pull requests or designs the way a CTO would, with
 
 # Go code and design review (CTO lens)
 
-Review as a CTO who will own this system in production for years. The question is not "does it work" but "is it simple, correct under load, testable, and maintainable by someone who did not write it". Judge against `golang/SPEC.md`.
+Review as a CTO who will own this system in production for years. The question is not "does it work" but "is it simple, correct under load, testable, and maintainable by someone who did not write it". Judge against `backend/golang/SPEC.md`.
 
 Do not comment on formatting or anything `gofmt`, `go vet` or `golangci-lint` would catch; say once that they should run in CI.
 

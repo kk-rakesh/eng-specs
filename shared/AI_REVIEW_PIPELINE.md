@@ -3,7 +3,7 @@
 Lessons adapted from Cloudflare's "Orchestrating AI Code Review at scale" (https://blog.cloudflare.com/ai-code-review/, Apr 20 2026). A single diff-in-a-prompt reviewer is noisy. Use specialist reviewers plus a coordinator, run in CI, with strict signal-over-noise rules.
 
 ## 1. Architecture
-- **Specialist reviewers**, each with a tight prompt: code quality (`CTO_REVIEW.md` of the language), security (`SECURITY_REVIEW.md`), performance, documentation, release/migration safety, UI fidelity (`FIGMA_FIDELITY.md`, UI changes only), and compliance with this repo's specs.
+- **Specialist reviewers**, each with a tight prompt: code quality (`CTO_REVIEW.md` of the language), security (`SECURITY_REVIEW.md`), performance, documentation, release/migration safety, UI fidelity (`shared/FIGMA_FIDELITY.md`, UI changes only), and compliance with this repo's specs.
 - **Coordinator** (strongest model) spawns reviewers, then runs a judge pass: deduplicate, re-categorize into the right section, drop speculative or nitpick findings, verify doubtful ones by reading the code, post one structured comment.
 - In this repo, that final coordinator pass is the **CTO review**: a review of the specialist reviews, informed by the applicable per-language `CTO_REVIEW.md` files.
 - Model tiers by job: top-tier model only for the coordinator (it reads every reviewer's output and makes the final call); standard-tier for the heavy sub-reviewers (code quality, security, performance); a cheap, fast model for text-heavy ones (documentation, release, AGENTS.md). All assignments are overridable at runtime from the control plane (section 9).

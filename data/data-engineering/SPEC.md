@@ -57,7 +57,7 @@ No `utils` or `common` dumping ground. Extract shared code at the rule of three.
 ## 9. Security and privacy
 - Least-privilege IAM per pipeline. Secrets from a secret manager, never in code, DAGs or logs.
 - PII classified at ingestion. Encrypt at rest and in transit. Mask or tokenize before gold unless needed. Retention and deletion (DPDP/GDPR requests) propagate through all layers.
-- Audit who reads sensitive tables. Follow `data-engineering/SECURITY_REVIEW.md`.
+- Audit who reads sensitive tables. Follow `data/data-engineering/SECURITY_REVIEW.md`.
 
 ## 10. Observability
 - Per run: rows in, rows out, rows rejected, duration, bytes, cost. Structured logs with run ID and batch ID.
@@ -73,4 +73,4 @@ No `utils` or `common` dumping ground. Extract shared code at the rule of three.
 Contract and owner set, idempotent and replay-tested, quality checks block bad publish, alerts and runbook exist, PII handled, cost tagged, CI green.
 
 ## Related
-Reviews: `data-engineering/CTO_REVIEW.md`, `data-engineering/SECURITY_REVIEW.md`. Downstream consumers: `data-science/SPEC.md`, `data-analytics/SPEC.md`. CI review pipeline: `shared/AI_REVIEW_PIPELINE.md`. Do not flag: formatting caught by linters, theoretical risks needing unlikely preconditions, unchanged code.
+Reviews: `data/data-engineering/CTO_REVIEW.md`, `data/data-engineering/SECURITY_REVIEW.md`. Downstream consumers: `data/data-science/SPEC.md`, `data/data-analytics/SPEC.md`. CI review pipeline: `shared/AI_REVIEW_PIPELINE.md`. Do not flag: formatting caught by linters, theoretical risks needing unlikely preconditions, unchanged code.
